@@ -1,0 +1,18 @@
+langchain
+langchain-google-genai
+langchain-community
+langchain-text-splitters
+faiss-cpu
+pypdf
+python-dotenv
+
+# --- SaaS Backend (FastAPI) ---
+fastapi
+uvicorn
+python-multipart
+pydantic
+
+# --- SaaS Frontend (Streamlit) ---
+streamlit
+requests
+httpx
