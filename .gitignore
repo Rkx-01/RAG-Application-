@@ -1,0 +1,7 @@
+.env
+.cache/
+faiss_index/
+storage/uploads/
+__pycache__/
+*.pyc
+.DS_Store
